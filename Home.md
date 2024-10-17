@@ -25,4 +25,6 @@ python run_TotalVibeSegmentator.py --img example/mri3.nii.gz --out_path  example
 
 python run_TotalVibeSegmentator.py --img example/mri4.nii.gz --out_path  example/seg4.nii.gz
 ```
-The segmentation are stored than in "example/segX.nii.gz". You can view the results with [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php) by first drag-and-drop the mriX.nii.gz and then drag-and-drop the segX.nii.gz (with X is a number from befor) and click on "Open as Segmentation"
+The segmentation is stored in "example/segX.nii.gz." You can view the results with [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php) by first drag-and-drop the mriX.nii.gz and then drag-and-drop the segX.nii.gz (with X is a number from before) and click on "Open as Segmentation"
+
+To run this script on your data update the paths.
