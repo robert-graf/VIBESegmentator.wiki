@@ -2,7 +2,7 @@ Welcome to the TotalVibeSegmentator wiki!
 
 ### Running an Example
 
-You have to install Python and packages as described in the readme and activate your environment.
+You have to install Python and packages as described in the [ReadMe.md](https://github.com/robert-graf/TotalVibeSegmentator/blob/example/README.md) and activate your environment.
 
 ```bash
 conda activate TotalVibeSegmentator
