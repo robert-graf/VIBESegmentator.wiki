@@ -14,7 +14,7 @@ Let's run some examples that were never seen during training. You can download a
 
 (Source: [link](https://zenodo.org/records/11367005) Number s0284, s0286, s0287, s0288)
 
-Unzip the file. For this example, we copied all in the 'example' folder where the run_TotalVibeSegmentator
+Unzip the file. For this example, we copied all files to a folder called 'example' where the run_TotalVibeSegmentator.py is located.
 ```bash
 
 python run_TotalVibeSegmentator.py --img example/mri1.nii.gz --out_path  example/seg1.nii.gz
